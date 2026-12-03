@@ -33,6 +33,17 @@ Węzły zaokrąglone: `A("tekst")`. Kolory przez `classDef`:
 | `dev` / `risk` | `#c3e6a5` / `#4a7c2a` | realizacja, ryzyka |
 | `later` | `#e6e6e6` / `#7a7a7a` | poza zakresem |
 
+## Rozmiar i układ
+
+- Układ poziomy (`flowchart LR`). Przy więcej niż 4–5 krokach dzielimy diagram na rzędy: podgrafy z `direction LR`, połączone ze sobą jako całość (`R1 --> R2`). Krawędź między węzłami z różnych rzędów wyłącza ich poziomy układ.
+- W Markdown osadzamy przez `<img>` ze stałą szerokością, żeby obraz nie zajmował całego ekranu:
+
+```html
+<p align="center"><img src="diagrams/nazwa.png" alt="Opis" width="640"></p>
+```
+
+Szerokość: 640 dla diagramów zwartych, 820 dla szerokich.
+
 ## Renderowanie
 
 ```bash

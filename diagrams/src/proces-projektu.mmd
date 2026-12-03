@@ -13,18 +13,24 @@ config:
     radius: 18
 ---
 flowchart TB
-  A("01 Zespół<br/>+ sposób pracy") --> B("02 Pomysł<br/>złożony,<br/>na 1–2 lata")
-  B --> C("03 Problem<br/>uzasadnienie")
-  C --> D("Business Case<br/>min. 3 opcje<br/>+ Do Nothing")
-  D --> E("Wymagania i MVP<br/>MoSCoW")
-  E --> F("DAR + DPR<br/>architektura, DoD")
-  F --> G("Rejestr ryzyk<br/>zagrożenia i szanse")
-  G -. kolejna iteracja .-> E
+  subgraph R1[" "]
+    direction LR
+    A("01 Zespół<br/>+ sposób pracy") --> B("02 Pomysł<br/>na 1–2 lata") --> C("03 Problem<br/>uzasadnienie") --> D("Business Case<br/>min. 3 opcje<br/>+ Do Nothing")
+  end
+  subgraph R2[" "]
+    direction LR
+    E("Wymagania i MVP<br/>MoSCoW") --> F("DAR + DPR<br/>architektura, DoD") --> G("Rejestr ryzyk<br/>zagrożenia i szanse")
+    G -. kolejna iteracja .-> E
+  end
+  R1 --> R2
+
   classDef start fill:#ffe08a,stroke:#b8860b,stroke-width:2px
   classDef feas fill:#ffb3a7,stroke:#c0392b,stroke-width:2px
   classDef found fill:#a8d8ea,stroke:#2b6f8f,stroke-width:2px
   classDef risk fill:#c3e6a5,stroke:#4a7c2a,stroke-width:2px
+  classDef row fill:none,stroke:none
   class A,B,C start
   class D feas
   class E,F found
   class G risk
+  class R1,R2 row
