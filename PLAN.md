@@ -17,7 +17,8 @@ Kroki według wymagań z ćwiczeń (slajdy 26 i 28) ułożone w fazy AgilePM.
 
 - [~] Pomysł: złożone przedsięwzięcie IT na 1–2 lata, wymagające wielu specjalistów → `docs/01-pomysl-i-problem.md`
 - [~] Problem uzasadniający projekt (kilka zdań)
-- [ ] Wstępna lista interesariuszy
+- [~] Wstępna lista interesariuszy
+- [x] Elevator speech (45 s, wersja ogólna + zakończenia pod słuchacza)
 
 ## Etap 2. Business Case · *Feasibility*
 
