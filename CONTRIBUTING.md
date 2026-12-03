@@ -29,7 +29,7 @@ Zasady:
 
 ## Diagramy
 
-Styl i renderowanie: [`diagrams/README.md`](diagrams/README.md). W Markdown osadzamy `.png`, a źródło `.mmd` trzymamy obok.
+Styl i renderowanie: [`diagrams/README.md`](diagrams/README.md). W Markdown osadzamy `.png` przez `<img>` ze stałą szerokością, a źródło `.mmd` trzymamy obok.
 
 ## Pull requesty i commity
 

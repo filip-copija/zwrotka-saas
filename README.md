@@ -4,7 +4,7 @@ SaaS do obsługi zwrotów i reklamacji dla małych i średnich sklepów internet
 
 Projekt zespołowy na ćwiczeniach z przedmiotu **Projekty IT** (UEK, Informatyka stosowana, II stopień, 2026–2028). Prowadzimy go według **AgilePM**, a ryzykami zarządzamy podejściem z **PRINCE2**.
 
-![Przebieg projektu](diagrams/proces-projektu.png)
+<p align="center"><img src="diagrams/proces-projektu.png" alt="Przebieg projektu" width="640"></p>
 
 ## O co chodzi
 

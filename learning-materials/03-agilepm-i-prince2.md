@@ -2,7 +2,7 @@
 
 Dwie metodyki, które łączymy: **AgilePM** odpowiada za to, *jak* dostarczamy rozwiązanie etapami, a **PRINCE2** za to, *jak* projektem zarządzamy i kontrolujemy ryzyko.
 
-![Fazy AgilePM](../diagrams/fazy-agilepm.png)
+<p align="center"><img src="../diagrams/fazy-agilepm.png" alt="Fazy AgilePM" width="820"></p>
 
 ## AgilePM: cykl życia
 

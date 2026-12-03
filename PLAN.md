@@ -2,7 +2,7 @@
 
 Kroki według wymagań z ćwiczeń (slajdy 26 i 28) ułożone w fazy AgilePM.
 
-![Fazy projektu](diagrams/fazy-agilepm.png)
+<p align="center"><img src="diagrams/fazy-agilepm.png" alt="Fazy AgilePM" width="820"></p>
 
 **Legenda:** `[ ]` do zrobienia · `[~]` w toku · `[x]` zrobione
 
