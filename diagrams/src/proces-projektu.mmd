@@ -1,0 +1,30 @@
+---
+config:
+  look: handDrawn
+  theme: base
+  themeVariables:
+    fontFamily: "Patrick Hand"
+    fontSize: 22px
+    lineColor: "#3b3b3b"
+    primaryTextColor: "#2b2b2b"
+    clusterBkg: "#fffdf7"
+    clusterBorder: "#9a9a9a"
+    edgeLabelBackground: "#fffdf7"
+    radius: 18
+---
+flowchart TB
+  A("01 Zespół<br/>+ sposób pracy") --> B("02 Pomysł<br/>złożony,<br/>na 1–2 lata")
+  B --> C("03 Problem<br/>uzasadnienie")
+  C --> D("Business Case<br/>min. 3 opcje<br/>+ Do Nothing")
+  D --> E("Wymagania i MVP<br/>MoSCoW")
+  E --> F("DAR + DPR<br/>architektura, DoD")
+  F --> G("Rejestr ryzyk<br/>zagrożenia i szanse")
+  G -. kolejna iteracja .-> E
+  classDef start fill:#ffe08a,stroke:#b8860b,stroke-width:2px
+  classDef feas fill:#ffb3a7,stroke:#c0392b,stroke-width:2px
+  classDef found fill:#a8d8ea,stroke:#2b6f8f,stroke-width:2px
+  classDef risk fill:#c3e6a5,stroke:#4a7c2a,stroke-width:2px
+  class A,B,C start
+  class D feas
+  class E,F found
+  class G risk
