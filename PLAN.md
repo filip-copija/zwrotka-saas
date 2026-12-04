@@ -9,7 +9,7 @@ Kroki według wymagań z ćwiczeń (slajdy 26 i 28) ułożone w fazy AgilePM.
 ## Etap 0. Zespół i sposób pracy · *Pre-Project*
 
 - [ ] Skład zespołu (3–4 osoby) w README
-- [ ] Mocne strony i preferowane role każdej osoby
+- [~] Role do wyboru i zadania na etapach → `docs/00-zespol-i-sposob-pracy.md` (ankieta w grupie)
 - [ ] Repo + zasady pracy (PR, przegląd, nazewnictwo commitów)
 - [ ] Kanał komunikacji i rytm spotkań
 
