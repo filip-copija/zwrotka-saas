@@ -32,17 +32,19 @@ Każda osoba wybiera jedną rolę w ankiecie. Role łączą AgilePM (dostarczani
 
 Każda rola poświęca **30–60 minut tygodniowo**. Szkic dokumentu przygotowuje Lider techniczny, a każda rola wnosi swoją część i przegląda całość.
 
+**Kiedy można zacząć:** **(teraz)**: od razu · **(wstępnie)**: od razu, ale zakres może się zmienić po Business Case · **(po BC)**, **(po wymaganiach)**, **(po DAR)**: po zakończeniu tamtego etapu.
+
 W obrębie etapu wszyscy pracują równolegle. Każdy pisze swoją część, nikt nie czeka na innych. Etap kończy wspólny krok (ok. 15 min).
 
 | Etap | Kierownik projektu | Wizjoner biznesowy | Analityk | Lider techniczny | Wspólny krok |
 |---|---|---|---|---|---|
-| **2. Business Case** | Harmonogram opcji (45 min) | Wybór wyróżnika i modelu cenowego z wariantów (45 min) | Arkusz scenariuszy: koszty, przychody, okres zwrotu (60 min) | Szkic, koszt budowy | Board zatwierdza opcję |
-| **5. Rejestr ryzyk** (równolegle z BC) | Rejestr i procedura (45 min) | Ryzyka rynkowe i szanse z oceną (30 min) | Skala oceny, ocena znanych ryzyk (45 min) | Ryzyka techniczne z oceną | Przegląd rejestru |
-| **3. Wymagania i MVP** | Wymagania z procesu i przepisów, np. 14 dni na reklamację (45 min) | Wymagania z perspektywy sklepu (60 min) | Wymagania raportu kosztów, mierniki (45 min) | Wymagania niefunkcjonalne, makiety | Głosowanie MoSCoW |
-| **4. DAR + DPR** | Organizacja pracy i narzędzia (45 min) | Kryteria akceptacji (45 min) | Plan testów, Definition of Done (45 min) | Architektura | Akceptacja DoD |
-| **6. MVP** (opcjonalnie) | Plan i przegląd timeboxu (30 min) | Scenariusz przeglądu jako klient (30 min) | Dane testowe (60 min) | Budowa | Przegląd MVP |
+| **2. Business Case** | Harmonogram opcji (45 min) **(teraz)** | Wybór wyróżnika i modelu cenowego z wariantów (45 min) **(teraz)** | Arkusz scenariuszy: koszty, przychody, okres zwrotu (60 min) **(teraz)** | Szkic, koszt budowy **(teraz)** | Board zatwierdza opcję |
+| **5. Rejestr ryzyk** (równolegle z BC) | Rejestr i procedura (45 min) **(teraz)** | Ryzyka rynkowe i szanse z oceną (30 min) **(teraz)** | Skala oceny, ocena znanych ryzyk (45 min) **(teraz)** | Ryzyka techniczne z oceną **(teraz)** | Przegląd rejestru |
+| **3. Wymagania i MVP** | Wymagania z procesu i przepisów, np. 14 dni na reklamację (45 min) **(teraz)** | Wymagania z perspektywy sklepu (60 min) **(wstępnie)** | Wymagania raportu kosztów, mierniki (45 min) **(wstępnie)** | Wymagania niefunkcjonalne **(teraz)**, makiety **(po BC)** | Głosowanie MoSCoW **(po BC)** |
+| **4. DAR + DPR** | Organizacja pracy i narzędzia (45 min) **(teraz)** | Kryteria akceptacji (45 min) **(po wymaganiach)** | Definition of Done **(teraz)**, plan testów **(po wymaganiach)** (45 min) | Architektura **(po wymaganiach)** | Akceptacja DoD |
+| **6. MVP** (opcjonalnie) | Plan i przegląd timeboxu (30 min) **(po DAR)** | Scenariusz przeglądu jako klient (30 min) **(po DAR)** | Dane testowe (60 min) **(po wymaganiach)** | Budowa **(po DAR)** | Przegląd MVP |
 
-**Kolejność etapów:** 2 i 5 równolegle → 3 → 4 → 6. Etap 3 korzysta z decyzji w Business Case, a etap 4 z wymagań. Etap trwa ok. 1–2 tygodni.
+**Kolejność etapów:** 2 i 5 równolegle → 3 → 4 → 6. Zadania oznaczone **(teraz)** można robić z wyprzedzeniem.
 
 ## Decyzje
 
